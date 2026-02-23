@@ -1,0 +1,3951 @@
+{
+  "breadcrumbs": [
+    {
+      "name": "World Market",
+      "url": "https://www.worldmarket.com/"
+    }
+  ],
+  "pagination": {
+    "currentPage": 1,
+    "hasNextPage": false,
+    "hasPreviousPage": false,
+    "nextPageUrl": "",
+    "previousPageUrl": "",
+    "totalPages": 2
+  },
+  "products": [
+    {
+      "additionalImages": [
+        {
+          "altText": "Leanna Channel Tufted Velvet Loveseat",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw93e53a99/images/large/105277_greenvelvet_v2.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 314,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Leanna Channel Tufted Velvet Loveseat",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw64aaace0/images/large/105277_greenvelvet_v1.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Leanna Channel Tufted Velvet Loveseat",
+      "preDiscountPrice": null,
+      "price": 699.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 699.99,
+        "minPrice": 699.99
+      },
+      "productId": "105277",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "105277"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/leanna-channel-tufted-velvet-loveseat-105277.html",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw4b2ab653/images/swatch/105277_camelpilevelvet.jpg",
+            "type": "color",
+            "value": "Camel Pile Velvet"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw75e3e1a3/images/swatch/105277_greenvelvet.jpg",
+            "type": "color",
+            "value": "Green Velvet"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwae7ed62f/images/swatch/105277_rustvelvet.jpg",
+            "type": "color",
+            "value": "Rust Velvet"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Orly Deep Seat Sofa",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwaff5ed43/images/large/125500_neutraltweed_v2.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.9,
+        "reviewCount": 19,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Orly Deep Seat Sofa",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw62d84e75/images/large/125500_neutraltweed_v1.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Orly Deep Seat Sofa",
+      "preDiscountPrice": null,
+      "price": 1199.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1199.99,
+        "minPrice": 1199.99
+      },
+      "productId": "125500",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "125500"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/orly-deep-seat-sofa-125500.html",
+      "variants": {
+        "variantCount": 1,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw2268ebb1/images/swatch/125500_neutraltweed.jpg",
+            "type": "color",
+            "value": "Neutral Tweed"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Brynn Feather Filled Sofa",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw6e0de067/images/large/108012_ivory_v2.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 125,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "Sale",
+          "type": "deal"
+        },
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Brynn Feather Filled Sofa",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw0c71b07b/images/large/108012_ivory_v1.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Brynn Feather Filled Sofa",
+      "preDiscountPrice": 1299.99,
+      "price": 909.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1299.99,
+        "minPrice": 909.99
+      },
+      "productId": "108012",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "108012"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/brynn-feather-filled-sofa-108012.html",
+      "variants": {
+        "variantCount": 4,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw40f6d4c2/images/swatch/108012_navyblue.jpg",
+            "type": "color",
+            "value": "Navy Blue"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwf28fe520/images/swatch/108012_oatmeal.jpg",
+            "type": "color",
+            "value": "Oatmeal"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw9390f3c7/images/swatch/108012_mocha.jpg",
+            "type": "color",
+            "value": "Mocha"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwd5e61463/images/swatch/108012_ivory.jpg",
+            "type": "color",
+            "value": "Ivory"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Brynn Feather Filled Seating Collection",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw0f1f73ac/images/large/SET85096_XXX_v2.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.8,
+        "reviewCount": 6,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Living Room Collections",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Brynn Feather Filled Seating Collection",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwd4d67c5f/images/large/SET85096_XXX_v1.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Brynn Feather Filled Seating Collection",
+      "preDiscountPrice": null,
+      "price": 299.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 299.99,
+        "minPrice": 299.99
+      },
+      "productId": "SET85096",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "119800"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/brynn-feather-filled-seating-collection-SET85096.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Frederick Recliner Loveseat",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw7def3779/images/large/135784_XXX_v2.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": [
+        {
+          "label": "New",
+          "type": "new"
+        }
+      ],
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Frederick Recliner Loveseat",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw201b9a70/images/large/135784_XXX_v1.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Frederick Recliner Loveseat",
+      "preDiscountPrice": null,
+      "price": 899.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 899.99,
+        "minPrice": 899.99
+      },
+      "productId": "135784",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "135784"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/frederick-recliner-loveseat-135784.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwae8cd407/images/swatch/135784_lightgray.jpg",
+            "type": "color",
+            "value": "Light Gray"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw65898ac6/images/swatch/135784_blue.jpg",
+            "type": "color",
+            "value": "Blue"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Harmony Boucle Swoop Arm Loveseat",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwc2ffb98b/images/large/129378_XXX_v2.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Harmony Boucle Swoop Arm Loveseat",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwea69e2f3/images/large/129378_XXX_v1.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Harmony Boucle Swoop Arm Loveseat",
+      "preDiscountPrice": null,
+      "price": 549.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 549.99,
+        "minPrice": 549.99
+      },
+      "productId": "129378",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "129378"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/harmony-boucle-swoop-arm-loveseat-129378.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw627c4b24/images/swatch/129378_gray.jpg",
+            "type": "color",
+            "value": "Gray"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwbf7ad0b1/images/swatch/129378_pebble.jpg",
+            "type": "color",
+            "value": "Pebble"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Whitfield Velvet Roll Arm Right Facing Sectional Sofa",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw614ed69c/images/large/134079_shadowblue_v2.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 1,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Sectionals",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Whitfield Velvet Roll Arm Right Facing Sectional Sofa",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw269e3cd7/images/large/134079_shadowblue_v1.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Whitfield Velvet Roll Arm Right Facing Sectional Sofa",
+      "preDiscountPrice": null,
+      "price": 1999.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1999.99,
+        "minPrice": 1999.99
+      },
+      "productId": "134079",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "134079"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/whitfield-velvet-roll-arm-right-facing-sectional-sofa-134079.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw135f47b0/images/swatch/134079_shadowblue.jpg",
+            "type": "color",
+            "value": "Shadow Blue"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwb10be82c/images/swatch/134079_khaki.jpg",
+            "type": "color",
+            "value": "Khaki"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Travis Mid Century Tufted Loveseat",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwb72a40cb/images/large/79022_XXX_v2.jpg?sw=385&sh=385&sm=fit&sfrm=tif&q=80"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 12,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Travis Mid Century Tufted Loveseat",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw056e5482/images/large/79022_XXX_v1.jpg?sw=385&sh=385&sm=fit&sfrm=tif&q=80"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Travis Mid Century Tufted Loveseat",
+      "preDiscountPrice": null,
+      "price": 699.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 699.99,
+        "minPrice": 699.99
+      },
+      "productId": "79022",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "79022"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/travis-mid-century-tufted-loveseat-79022.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwdf12a40f/images/swatch/79022_green.jpg",
+            "type": "color",
+            "value": "Green"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwa9fe6c75/images/swatch/79022_gray.jpg",
+            "type": "color",
+            "value": "Gray"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Brant Tufted Loveseat",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw2b810841/images/large/105689_XXX_v2.jpg?sw=385&sh=385&sm=fit&sfrm=tif&q=80"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 1,
+        "reviewCount": 1,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Brant Tufted Loveseat",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwea6044e4/images/large/105689_XXX_v1.jpg?sw=385&sh=385&sm=fit&sfrm=tif&q=80"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Brant Tufted Loveseat",
+      "preDiscountPrice": null,
+      "price": 549.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 549.99,
+        "minPrice": 549.99
+      },
+      "productId": "105689",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "105689"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/brant-tufted-loveseat-105689.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw3600c2ec/images/swatch/105689_navy.jpg",
+            "type": "color",
+            "value": "Navy"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwc4a73c0e/images/swatch/105689_gray.jpg",
+            "type": "color",
+            "value": "Gray"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Richmond Linen Slipcover Loveseat",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwd4f6c6ae/images/large/109039_XXX_v2.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4,
+        "reviewCount": 4,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Richmond Linen Slipcover Loveseat",
+          "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw0cfeef4f/images/large/109039_XXX_v1.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Richmond Linen Slipcover Loveseat",
+      "preDiscountPrice": null,
+      "price": 1099.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1099.99,
+        "minPrice": 1099.99
+      },
+      "productId": "109039",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "109039"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/richmond-linen-slipcover-loveseat-109039.html",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw71f3a5ec/images/swatch/109039_ivory.jpg",
+            "type": "color",
+            "value": "Ivory"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw705493e1/images/swatch/109039_navy.jpg",
+            "type": "color",
+            "value": "Navy"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwe1e8637c/images/swatch/109039_gray.jpg",
+            "type": "color",
+            "value": "Gray"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 1,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Renne Microfiber Tufted Roll Arm Loveseat",
+      "preDiscountPrice": null,
+      "price": 499.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 499.99,
+        "minPrice": 499.99
+      },
+      "productId": "129370",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "129370"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/renne-microfiber-tufted-roll-arm-loveseat-129370.html",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwf4fb3623/images/swatch/129370_brown.jpg",
+            "type": "color",
+            "value": "Brown"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwa5ea46cf/images/swatch/129370_black.jpg",
+            "type": "color",
+            "value": "Black"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw03384e5e/images/swatch/129370_blue.jpg",
+            "type": "color",
+            "value": "Blue"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": [
+        {
+          "label": "New",
+          "type": "new"
+        }
+      ],
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Bengel Slipcover Convertible Twin Sleeper Loveseat",
+      "preDiscountPrice": null,
+      "price": 999.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 999.99,
+        "minPrice": 999.99
+      },
+      "productId": "135780",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "135780"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/bengel-slipcover-convertible-twin-sleeper-loveseat-135780.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw4240517f/images/swatch/135780_oatmeal.jpg",
+            "type": "color",
+            "value": "Oatmeal"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw9caf6fb9/images/swatch/135780_navy.jpg",
+            "type": "color",
+            "value": "Navy"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Rylan Faux Sherpa Curved Back Loveseat",
+      "preDiscountPrice": null,
+      "price": 599.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 599.99,
+        "minPrice": 599.99
+      },
+      "productId": "129341",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "129341"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/rylan-faux-sherpa-curved-back-loveseat-129341.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwe987f786/images/swatch/129341_ivorysherpa.jpg",
+            "type": "color",
+            "value": "Ivory Sherpa"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwb5573e26/images/swatch/129341_mossgreen.jpg",
+            "type": "color",
+            "value": "Moss Green"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Carthage Textured Velvet Modern Sofa",
+      "preDiscountPrice": null,
+      "price": 1599.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1599.99,
+        "minPrice": 1599.99
+      },
+      "productId": "128177",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "128177"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/carthage-textured-velvet-modern-sofa-128177.html",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw61b85ce8/images/swatch/128177_mauve.jpg",
+            "type": "color",
+            "value": "Mauve"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw726f664a/images/swatch/128177_taupe.jpg",
+            "type": "color",
+            "value": "Taupe"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwa1fa2696/images/swatch/128177_cream.jpg",
+            "type": "color",
+            "value": "Cream"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Burton Velvet Curved Sofa",
+      "preDiscountPrice": null,
+      "price": 2099.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 2099.99,
+        "minPrice": 2099.99
+      },
+      "productId": "119846",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "119846"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/burton-velvet-curved-sofa-119846.html",
+      "variants": {
+        "variantCount": 5,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwc343215c/images/swatch/119846_brown.jpg",
+            "type": "color",
+            "value": "Brown"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw11660cfd/images/swatch/119846_cognac.jpg",
+            "type": "color",
+            "value": "Cognac"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwabbfd036/images/swatch/119846_cream.jpg",
+            "type": "color",
+            "value": "Cream"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwdcac21e7/images/swatch/119846_gray.jpg",
+            "type": "color",
+            "value": "Gray"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw4b428bbe/images/swatch/119846_green.jpg",
+            "type": "color",
+            "value": "Green"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Walter Cream Round Back Sofa",
+      "preDiscountPrice": null,
+      "price": 349.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 349.99,
+        "minPrice": 349.99
+      },
+      "productId": "132275",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "57012203"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/walter-cream-round-back-sofa-57012203.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Providence Heathered Ivory Slope Arm Bench Seat Sofa",
+      "preDiscountPrice": null,
+      "price": 1299.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1299.99,
+        "minPrice": 1299.99
+      },
+      "productId": "132329",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "642846"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/providence-heathered-ivory-slope-arm-bench-seat-sofa-642846.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Espinoza Gray Channel Tufted Sofa",
+      "preDiscountPrice": null,
+      "price": 349.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 349.99,
+        "minPrice": 349.99
+      },
+      "productId": "132276",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "57012204"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/espinoza-gray-channel-tufted-sofa-57012204.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Nolan Boucle Channel Tufted Convertible Sleeper Loveseat",
+      "preDiscountPrice": null,
+      "price": 1399.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1399.99,
+        "minPrice": 1399.99
+      },
+      "productId": "129355",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "129355"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/nolan-boucle-channel-tufted-convertible-sleeper-loveseat-129355.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw0e2672b3/images/swatch/129355_ivory.jpg",
+            "type": "color",
+            "value": "Ivory"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw93b3692d/images/swatch/129355_charcoal.jpg",
+            "type": "color",
+            "value": "Charcoal"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 5,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Enfield Tweed Sofa",
+      "preDiscountPrice": null,
+      "price": 899.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 899.99,
+        "minPrice": 899.99
+      },
+      "productId": "113112",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "113112"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/enfield-tweed-sofa-113112.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw657820bf/images/swatch/113112_beige.jpg",
+            "type": "color",
+            "value": "Beige"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw2619e873/images/swatch/113112_gray.jpg",
+            "type": "color",
+            "value": "Gray"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.5,
+        "reviewCount": 2,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Brant Tufted Sofa",
+      "preDiscountPrice": null,
+      "price": 699.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 699.99,
+        "minPrice": 699.99
+      },
+      "productId": "105688",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "105688"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/brant-tufted-sofa-105688.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw6cf9e48e/images/swatch/105688_navy.jpg",
+            "type": "color",
+            "value": "Navy"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwda8c1551/images/swatch/105688_gray.jpg",
+            "type": "color",
+            "value": "Gray"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 56,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Sacha Chenille Slope Arm Sofa",
+      "preDiscountPrice": null,
+      "price": 999.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 999.99,
+        "minPrice": 999.99
+      },
+      "productId": "128088",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "128088"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/sacha-chenille-slope-arm-sofa-128088.html",
+      "variants": {
+        "variantCount": 1,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw17862fbc/images/swatch/128088_goldenyellow.jpg",
+            "type": "color",
+            "value": "Golden Yellow"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "Sale",
+          "type": "deal"
+        },
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Benches & Ottomans",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Carlyle Ivory Faux Slipcover Upholstered Sofa Ottoman",
+      "preDiscountPrice": 349.99,
+      "price": 87.49,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 87.49,
+        "minPrice": 87.49
+      },
+      "productId": "131086",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "648332"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/carlyle-ivory-faux-slipcover-upholstered-sofa-ottoman-648332.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Harmony Boucle Swoop Arm Sofa",
+      "preDiscountPrice": null,
+      "price": 649.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 649.99,
+        "minPrice": 649.99
+      },
+      "productId": "129368",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "129368"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/harmony-boucle-swoop-arm-sofa-129368.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwe6fac4b4/images/swatch/129368_pebble.jpg",
+            "type": "color",
+            "value": "Pebble"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw38bf9c8a/images/swatch/129368_gray.jpg",
+            "type": "color",
+            "value": "Gray"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3,
+        "reviewCount": 1,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Clermont Tufted Track Arm Sofa",
+      "preDiscountPrice": null,
+      "price": 699.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 699.99,
+        "minPrice": 699.99
+      },
+      "productId": "129375",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "129375"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/clermont-tufted-track-arm-sofa-129375.html",
+      "variants": {
+        "variantCount": 1,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw25651a73/images/swatch/129375_olive.jpg",
+            "type": "color",
+            "value": "Olive"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.3,
+        "reviewCount": 3,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Merchland White Cotton Slipcover Sofa",
+      "preDiscountPrice": null,
+      "price": 899.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 899.99,
+        "minPrice": 899.99
+      },
+      "productId": "127164",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "57010882"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/merchland-white-cotton-slipcover-sofa-57010882.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Maya Tufted Sofa",
+      "preDiscountPrice": null,
+      "price": 999.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 999.99,
+        "minPrice": 999.99
+      },
+      "productId": "115312",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "115312"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/maya-tufted-sofa-115312.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwa25d3975/images/swatch/115312_blue.jpg",
+            "type": "color",
+            "value": "Blue"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwdab8d181/images/swatch/115312_tan.jpg",
+            "type": "color",
+            "value": "Tan"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Groton Linen Pillow Arm Sofa",
+      "preDiscountPrice": null,
+      "price": 499.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 499.99,
+        "minPrice": 499.99
+      },
+      "productId": "129367",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "129367"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/groton-linen-pillow-arm-sofa-129367.html",
+      "variants": {
+        "variantCount": 1,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw2258c90c/images/swatch/129367_lightgray.jpg",
+            "type": "color",
+            "value": "Light Gray"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 1,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Cannon Mid Century Tufted Upholstered Loveseat",
+      "preDiscountPrice": null,
+      "price": 799.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 799.99,
+        "minPrice": 799.99
+      },
+      "productId": "109037",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "109037"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/cannon-mid-century-tufted-upholstered-loveseat-109037.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw3f8bdf09/images/swatch/109037_cream.jpg",
+            "type": "color",
+            "value": "Cream"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw12e7d207/images/swatch/109037_gray.jpg",
+            "type": "color",
+            "value": "Gray"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Malone Light Gray Tufted Track Arm Sofa",
+      "preDiscountPrice": null,
+      "price": 349.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 349.99,
+        "minPrice": 349.99
+      },
+      "productId": "132274",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "57012202"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/malone-light-gray-tufted-track-arm-sofa-57012202.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4,
+        "reviewCount": 1,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Clements Boucle Curved Mid Century Sofa",
+      "preDiscountPrice": null,
+      "price": 1699.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1699.99,
+        "minPrice": 1699.99
+      },
+      "productId": "127257",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "127257"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/clements-boucle-curved-mid-century-sofa-127257.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw536444cf/images/swatch/127257_cream.jpg",
+            "type": "color",
+            "value": "Cream"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwc7fffb6d/images/swatch/127257_brown.jpg",
+            "type": "color",
+            "value": "Brown"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 1,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Phillips Steel Gray Crushed Velvet Tufted Chesterfield Sofa",
+      "preDiscountPrice": null,
+      "price": 999.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 999.99,
+        "minPrice": 999.99
+      },
+      "productId": "131081",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "650371"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/phillips-steel-gray-crushed-velvet-tufted-chesterfield-sofa-650371.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Renne Microfiber Tufted Roll Arm Sofa",
+      "preDiscountPrice": null,
+      "price": 699.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 699.99,
+        "minPrice": 699.99
+      },
+      "productId": "129372",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "129372"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/renne-microfiber-tufted-roll-arm-sofa-129372.html",
+      "variants": {
+        "variantCount": 4,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw05bce63f/images/swatch/129372_black.jpg",
+            "type": "color",
+            "value": "Black"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwd1e18873/images/swatch/129372_beige.jpg",
+            "type": "color",
+            "value": "Beige"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw95b58d6a/images/swatch/129372_brown.jpg",
+            "type": "color",
+            "value": "Brown"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw89892ede/images/swatch/129372_blue.jpg",
+            "type": "color",
+            "value": "Blue"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Mercer Slope Arm Tufted Convertible Queen Sleeper Sofa",
+      "preDiscountPrice": null,
+      "price": 1499.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1499.99,
+        "minPrice": 1499.99
+      },
+      "productId": "129352",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "129352"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/mercer-slope-arm-tufted-convertible-queen-sleeper-sofa-129352.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw0560ebb4/images/swatch/129352_navy.jpg",
+            "type": "color",
+            "value": "Navy"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw673a4658/images/swatch/129352_oyster.jpg",
+            "type": "color",
+            "value": "Oyster"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "New",
+          "type": "new"
+        },
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Sectionals",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Orly Oatmeal Tweed Deep Seat Right Facing Sectional Sofa",
+      "preDiscountPrice": null,
+      "price": 1999.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1999.99,
+        "minPrice": 1999.99
+      },
+      "productId": "135120",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "655067"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/orly-oatmeal-tweed-deep-seat-right-facing-sectional-sofa-655067.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Artemisa Neutral Curved Modern Sofa",
+      "preDiscountPrice": null,
+      "price": 1399.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1399.99,
+        "minPrice": 1399.99
+      },
+      "productId": "123128",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "123128"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/artemisa-neutral-curved-modern-sofa-123128.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw43b43358/images/swatch/123128_beige.jpg",
+            "type": "color",
+            "value": "Beige"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw66168f32/images/swatch/123128_cream.jpg",
+            "type": "color",
+            "value": "Cream"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 4,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Richmond Linen Slipcover Sofa",
+      "preDiscountPrice": null,
+      "price": 1299.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1299.99,
+        "minPrice": 1299.99
+      },
+      "productId": "109040",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "109040"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/richmond-linen-slipcover-sofa-109040.html",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwd61802e8/images/swatch/109040_ivory.jpg",
+            "type": "color",
+            "value": "Ivory"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwe88b9566/images/swatch/109040_gray.jpg",
+            "type": "color",
+            "value": "Gray"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwfc5a6d5b/images/swatch/109040_navy.jpg",
+            "type": "color",
+            "value": "Navy"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 1,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Mercer Tufted Convertible Full Sleeper Sofa",
+      "preDiscountPrice": null,
+      "price": 1299.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1299.99,
+        "minPrice": 1299.99
+      },
+      "productId": "129353",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "129353"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/mercer-tufted-convertible-full-sleeper-sofa-129353.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwa5b13724/images/swatch/129353_oyster.jpg",
+            "type": "color",
+            "value": "Oyster"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwcf0fdb30/images/swatch/129353_navy.jpg",
+            "type": "color",
+            "value": "Navy"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 2,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Rawson Tufted Track Arm Sofa",
+      "preDiscountPrice": null,
+      "price": 1499.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1499.99,
+        "minPrice": 1499.99
+      },
+      "productId": "119351",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "119351"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/rawson-tufted-track-arm-sofa-119351.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwd39cfce0/images/swatch/119351_denimblue.jpg",
+            "type": "color",
+            "value": "Denim Blue"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwdfa35df1/images/swatch/119351_turquoise.jpg",
+            "type": "color",
+            "value": "Turquoise"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Tamerton Natural Exposed Wood Sofa",
+      "preDiscountPrice": null,
+      "price": 1199.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1199.99,
+        "minPrice": 1199.99
+      },
+      "productId": "123398",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "123398"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/tamerton-natural-exposed-wood-sofa-123398.html",
+      "variants": {
+        "variantCount": 1,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwb1514d5c/images/swatch/123398_lightgray.jpg",
+            "type": "color",
+            "value": "Light Gray"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 2,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Travis Mid Century Tufted Sofa",
+      "preDiscountPrice": null,
+      "price": 899.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 899.99,
+        "minPrice": 899.99
+      },
+      "productId": "94774",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "94774"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/travis-mid-century-tufted-sofa-94774.html",
+      "variants": {
+        "variantCount": 1,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw912c1796/images/swatch/94774_gray.jpg",
+            "type": "color",
+            "value": "Gray"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Fredo Boucle Art Deco Curved Sofa",
+      "preDiscountPrice": null,
+      "price": 1499.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1499.99,
+        "minPrice": 1499.99
+      },
+      "productId": "128175",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "128175"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/fredo-boucle-art-deco-curved-sofa-128175.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw2f6e56cb/images/swatch/128175_honey.jpg",
+            "type": "color",
+            "value": "Honey"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw0b194d21/images/swatch/128175_lightbrown.jpg",
+            "type": "color",
+            "value": "Light Brown"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 5,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Daxton Rust Velvet Slope Arm Mid Century Sofa",
+      "preDiscountPrice": null,
+      "price": 899.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 899.99,
+        "minPrice": 899.99
+      },
+      "productId": "131082",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "650370"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/daxton-rust-velvet-slope-arm-mid-century-sofa-650370.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Calidad Cafe au Lait Velvet 2 Piece Modular Loveseat",
+      "preDiscountPrice": null,
+      "price": 1499.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1499.99,
+        "minPrice": 1499.99
+      },
+      "productId": "128180",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "57011081"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/calidad-cafe-au-lait-velvet-2-piece-modular-loveseat-57011081.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Living Room Collections",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Rylan Faux Sherpa Seating Collection",
+      "preDiscountPrice": 179.99,
+      "price": 89.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 599.99,
+        "minPrice": 89.99
+      },
+      "productId": "SET126621",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "126621"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/rylan-faux-sherpa-seating-collection-SET126621.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 2,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Living Room Collections",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Camile Velvet Seating Collection",
+      "preDiscountPrice": null,
+      "price": 499.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 499.99,
+        "minPrice": 499.99
+      },
+      "productId": "SET122617",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "128054"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/camile-velvet-seating-collection-SET122617.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Rexburg Natural Linen Slipcover Convertible Sleeper Sofa",
+      "preDiscountPrice": null,
+      "price": 1899.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1899.99,
+        "minPrice": 1899.99
+      },
+      "productId": "129350",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "57011156"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/rexburg-natural-linen-slipcover-convertible-sleeper-sofa-57011156.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 23,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Carson Chenille Curved Slope Arm Mid Century Sofa",
+      "preDiscountPrice": null,
+      "price": 799.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 799.99,
+        "minPrice": 799.99
+      },
+      "productId": "128055",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "128055"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/carson-chenille-curved-slope-arm-mid-century-sofa-128055.html",
+      "variants": {
+        "variantCount": 1,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwf30ab93a/images/swatch/128055_rust.jpg",
+            "type": "color",
+            "value": "Rust"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 61,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Sectionals",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Camile Velvet Right Facing Sectional Sofa",
+      "preDiscountPrice": null,
+      "price": 1799.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1799.99,
+        "minPrice": 1799.99
+      },
+      "productId": "114249",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "114249"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/camile-velvet-right-facing-sectional-sofa-114249.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw46d22d87/images/swatch/114249_sagegreenvelvet.jpg",
+            "type": "color",
+            "value": "Sage Green Velvet"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw0e537aee/images/swatch/114249_sandvelvet.jpg",
+            "type": "color",
+            "value": "Sand Velvet"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 2,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sectionals",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Rawson Tufted Track Arm Sectional Sofa",
+      "preDiscountPrice": null,
+      "price": 2499.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 2499.99,
+        "minPrice": 2499.99
+      },
+      "productId": "119353",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "119353"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/rawson-tufted-track-arm-sectional-sofa-119353.html",
+      "variants": {
+        "variantCount": 1,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw2cfa9f4e/images/swatch/119353_turquoise.jpg",
+            "type": "color",
+            "value": "Turquoise"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sofas & Loveseats",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Nolan Boucle Channel Tufted Split Back Convertible Sleeper Sofa",
+      "preDiscountPrice": null,
+      "price": 1799.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1799.99,
+        "minPrice": 1799.99
+      },
+      "productId": "129354",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "129354"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/nolan-boucle-channel-tufted-split-back-convertible-sleeper-sofa-129354.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw5b695b60/images/swatch/129354_charcoal.jpg",
+            "type": "color",
+            "value": "Charcoal"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwd96798ec/images/swatch/129354_ivory.jpg",
+            "type": "color",
+            "value": "Ivory"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "New",
+          "type": "new"
+        },
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Living Room Collections",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Providence Ivory Slope Arm Sofa Collection",
+      "preDiscountPrice": null,
+      "price": 499.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 499.99,
+        "minPrice": 499.99
+      },
+      "productId": "SET132329",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "657523"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/providence-ivory-slope-arm-sofa-collection-SET132329.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.9,
+        "reviewCount": 13,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Sectionals",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Camile Velvet Left Facing Sectional Sofa",
+      "preDiscountPrice": null,
+      "price": 1799.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1799.99,
+        "minPrice": 1799.99
+      },
+      "productId": "128054",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "128054"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/camile-velvet-left-facing-sectional-sofa-128054.html",
+      "variants": {
+        "variantCount": 1,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwced4d5c9/images/swatch/128054_green.jpg",
+            "type": "color",
+            "value": "Green"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 1,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Living Room Collections",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Montclair 2 Piece Modular Loveseat",
+      "preDiscountPrice": null,
+      "price": 959.98,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 959.98,
+        "minPrice": 959.98
+      },
+      "productId": "SKU1135",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "SKU1135"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/montclair-2-piece-modular-loveseat-SKU1135.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw799c1d8c/images/swatch/SKU1135_ivorywoven.jpg",
+            "type": "color",
+            "value": "Ivory Woven"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwc3d6c362/images/swatch/SKU1135_rustvelvet.jpg",
+            "type": "color",
+            "value": "Rust Velvet"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sectionals",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Amos Cream Corduroy 3 Piece Modular Right Sectional Sofa",
+      "preDiscountPrice": null,
+      "price": 2199.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 2199.99,
+        "minPrice": 2199.99
+      },
+      "productId": "124753",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "57010643"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/amos-cream-corduroy-3-piece-modular-right-sectional-sofa-57010643.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sectionals",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Amos Cream Corduroy 3 Piece Modular Left Sectional Sofa",
+      "preDiscountPrice": null,
+      "price": 2199.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 2199.99,
+        "minPrice": 2199.99
+      },
+      "productId": "124754",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "57010644"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/amos-cream-corduroy-3-piece-modular-left-sectional-sofa-57010644.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": null,
+      "brand": "",
+      "category": "Sectionals",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Calidad Cafe au Lait Velvet 3 Piece Modular Sectional Sofa",
+      "preDiscountPrice": null,
+      "price": 2199.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 2199.99,
+        "minPrice": 2199.99
+      },
+      "productId": "128182",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "57011083"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/calidad-cafe-au-lait-velvet-3-piece-modular-sectional-sofa-57011083.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Living Room Collections",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Montclair 2 Piece Armless Modular Loveseat with Storage",
+      "preDiscountPrice": null,
+      "price": 859.98,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 859.98,
+        "minPrice": 859.98
+      },
+      "productId": "SKU1134",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "SKU1134"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/montclair-2-piece-armless-modular-loveseat-with-storage-SKU1134.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw1417ca53/images/swatch/SKU1134_ivorywoven.jpg",
+            "type": "color",
+            "value": "Ivory Woven"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw6be5f5de/images/swatch/SKU1134_rustvelvet.jpg",
+            "type": "color",
+            "value": "Rust Velvet"
+          }
+        ]
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "",
+      "badges": [
+        {
+          "label": "World Market Exclusive",
+          "type": "info"
+        }
+      ],
+      "brand": "",
+      "category": "Living Room Collections",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Montclair Modular Sectional Sofa with Storage Collection",
+      "preDiscountPrice": null,
+      "price": 329.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 329.99,
+        "minPrice": 329.99
+      },
+      "productId": "SET131096",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "131097"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/montclair-modular-sectional-sofa-with-storage-collection-SET131096.html",
+      "variants": {
+        "variantCount": 0,
+        "visibleOptions": null
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": null,
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Online Only",
+      "badges": [
+        {
+          "label": "New",
+          "type": "new"
+        }
+      ],
+      "brand": "",
+      "category": "Sectionals",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": null,
+      "isSponsored": false,
+      "name": "Quintus Reversible Chaise Sectional Sofa",
+      "preDiscountPrice": null,
+      "price": 1199.99,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 1199.99,
+        "minPrice": 1199.99
+      },
+      "productId": "135782",
+      "promotions": [],
+      "reviews": [],
+      "seller": {
+        "name": "World Market",
+        "rating": 0,
+        "url": "https://www.worldmarket.com"
+      },
+      "serialNumbers": [
+        {
+          "type": "SKU",
+          "value": "135782"
+        }
+      ],
+      "shipping": {
+        "freeShipping": false,
+        "shippingCost": 0
+      },
+      "specifications": [],
+      "url": "https://www.worldmarket.com/p/quintus-reversible-chaise-sectional-sofa-135782.html",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": [
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw2778e762/images/swatch/135782_ivory.jpg",
+            "type": "color",
+            "value": "Ivory"
+          },
+          {
+            "imageUrl": "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw0c276ca5/images/swatch/135782_black.jpg",
+            "type": "color",
+            "value": "Black"
+          }
+        ]
+      },
+      "videos": []
+    }
+  ],
+  "recommendations": {
+    "relatedProducts": [
+      {
+        "currency": "USD",
+        "imageUrl": "",
+        "name": "Montclair 4 Piece Modular Chaise Sofa with Storage",
+        "price": 1719.96,
+        "url": "https://www.worldmarket.com/p/montclair-4-piece-modular-chaise-sofa-with-storage-SKU1137.html"
+      },
+      {
+        "currency": "USD",
+        "imageUrl": "",
+        "name": "Sophie Upholstered Swivel Chair",
+        "price": 529.99,
+        "url": "https://www.worldmarket.com/p/sophie-upholstered-swivel-chair-112628.html"
+      },
+      {
+        "currency": "USD",
+        "imageUrl": "",
+        "name": "Augustus Wood Library Bookshelf",
+        "price": 799.99,
+        "url": "https://www.worldmarket.com/p/augustus-wood-library-bookshelf-130791.html"
+      },
+      {
+        "currency": "USD",
+        "imageUrl": "",
+        "name": "Brynn Feather Filled Sofa",
+        "price": 1299.99,
+        "url": "https://www.worldmarket.com/p/brynn-feather-filled-sofa-108012.html"
+      },
+      {
+        "currency": "USD",
+        "imageUrl": "",
+        "name": "Wood Campaign Desk",
+        "price": 349.99,
+        "url": "https://www.worldmarket.com/p/wood-campaign-desk-126043.html"
+      },
+      {
+        "currency": "USD",
+        "imageUrl": "",
+        "name": "Amira Wood and Metal Arch Display Cabinet",
+        "price": 999.99,
+        "url": "https://www.worldmarket.com/p/amira-wood-and-metal-arch-display-cabinet-128431.html"
+      },
+      {
+        "currency": "USD",
+        "imageUrl": "",
+        "name": "Isaiah Tufted Mid Century Upholstered Chair",
+        "price": 499.99,
+        "url": "https://www.worldmarket.com/p/isaiah-tufted-mid-century-upholstered-chair-128419.html"
+      },
+      {
+        "currency": "USD",
+        "imageUrl": "",
+        "name": "Round White Marble and Black Metal Bistro Side Table",
+        "price": 249.99,
+        "url": "https://www.worldmarket.com/p/round-white-marble-and-black-metal-bistro-side-table-541148.html"
+      },
+      {
+        "currency": "USD",
+        "imageUrl": "",
+        "name": "Brynn Feather Filled Swivel Chair",
+        "price": 629.99,
+        "url": "https://www.worldmarket.com/p/brynn-feather-filled-swivel-chair-85096.html"
+      },
+      {
+        "currency": "USD",
+        "imageUrl": "",
+        "name": "Amolea Wood and Rattan Counter Stool",
+        "price": 279.99,
+        "url": "https://www.worldmarket.com/p/amolea-wood-and-rattan-counter-stool-119785.html"
+      },
+      {
+        "currency": "USD",
+        "imageUrl": "",
+        "name": "Leanna Channel Tufted Velvet Loveseat",
+        "price": 699.99,
+        "url": "https://www.worldmarket.com/p/leanna-channel-tufted-velvet-loveseat-105277.html"
+      },
+      {
+        "currency": "USD",
+        "imageUrl": "",
+        "name": "Raya Teal And Multicolor Floral Wool Area Rug",
+        "price": 129.99,
+        "url": "https://www.worldmarket.com/p/raya-teal-and-multicolor-floral-wool-area-rug-110049.html"
+      },
+      {
+        "currency": "USD",
+        "imageUrl": "",
+        "name": "Ashlyn Walnut Brown Wood Bookshelf",
+        "price": 349.99,
+        "url": "https://www.worldmarket.com/p/ashlyn-walnut-brown-wood-bookshelf-516570.html"
+      },
+      {
+        "currency": "USD",
+        "imageUrl": "",
+        "name": "Maliyah Exposed Wood Upholstered Dining Chair Set of 2",
+        "price": 459.98,
+        "url": "https://www.worldmarket.com/p/maliyah-exposed-wood-upholstered-dining-chair-set-of-2-124098.html"
+      },
+      {
+        "currency": "USD",
+        "imageUrl": "",
+        "name": "Donatella Upholstered Storage Bench",
+        "price": 299.99,
+        "url": "https://www.worldmarket.com/p/donatella-upholstered-storage-bench-126998.html"
+      }
+    ]
+  },
+  "searchMetadata": {
+    "query": "“sofas ”",
+    "resultsDisplayed": 60,
+    "searchType": "keyword",
+    "searchUrl": "",
+    "totalResults": 73
+  }
+}

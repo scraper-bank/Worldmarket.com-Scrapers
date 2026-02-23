@@ -1,0 +1,150 @@
+{
+  "aggregateRating": {
+    "bestRating": 5,
+    "ratingValue": 4.63,
+    "reviewCount": 48,
+    "worstRating": 1
+  },
+  "availability": "out_of_stock",
+  "brand": "World Market",
+  "category": "Dinnerware Collections",
+  "currency": "USD",
+  "description": "The classic style, bright white glossy finish and elegant simplicity of our Coupe dinnerware from Thailand makes it a go-to for everyday meals and entertaining. Paired with colorful patterns or solid neutrals, these new dining essentials set an inviting table.",
+  "features": [],
+  "images": [
+    {
+      "alt_text": "Coupe White Porcelain Dinnerware Collection image number 0",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwb0cf0350/images/large/SET1305_XXX_v1.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Dinnerware Collection image number 1",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw57d274c7/images/large/SET1305_XXX_v2.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Dinnerware Collection image number 2",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw91be39f6/images/large/SET1305_XXX_v3.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Dinnerware Collection image number 3",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw26f35ce4/images/large/SET1305_XXX_v4.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Dinnerware Collection image number 4",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwd4de8a5f/images/large/SET1305_XXX_v5.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Dinnerware Collection image number 5",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwc2581d78/images/large/SET1305_XXX_v6.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Dinnerware Collection image number 6",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw75b2f633/images/large/SET1305_XXX_v7.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Salad Plate image number 0",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwdc41adda/images/large/1306_XXX_v1.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Salad Plate image number 1",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwb469824d/images/large/1306_XXX_v2.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Salad Plate image number 2",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwa1ad6224/images/large/1306_XXX_v3.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Dinner Plate image number 0",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwdae720a0/images/large/1305_XXX_v1.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Dinner Plate image number 1",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwb5c9124c/images/large/1305_XXX_v2.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Dinner Plate image number 2",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw34177c80/images/large/1305_XXX_v3.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Low Bowl image number 0",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwb9d681ee/images/large/134469_XXX_v1.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Soup Bowl Set of 2 image number 0",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwed6e178b/images/large/1307_XXX_v1.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Soup Bowl Set of 2 image number 1",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw2180280a/images/large/1307_XXX_v2.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Mug Set of 2 image number 0",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw2f67a5f6/images/large/1310_XXX_v1.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Mug Set of 2 image number 1",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw66aa3cc8/images/large/1310_XXX_v2.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Cereal Bowl Set Of 4 image number 0",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwd9ad8e6f/images/large/1308_XXX_v1.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Cereal Bowl Set Of 4 image number 1",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw97154bc2/images/large/1308_XXX_v2.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Serving Bowl image number 0",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw31b65c3f/images/large/1537_XXX_v1.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Serving Bowl image number 1",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwc50d51d7/images/large/1537_XXX_v2.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Flared Rim Serving Bowl image number 0",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwddbb8fe8/images/large/1546_XXX_v1.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain Flared Rim Serving Bowl image number 1",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwae739c81/images/large/1546_XXX_v2.jpg?sw=2000&sh=2000&sm=fit&sfrm=jpg&q=80"
+    },
+    {
+      "alt_text": "Coupe White Porcelain 16 Piece Dinnerware Set image number 0",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw5ce2abfd/images/large/87037_XXX_v1.jpg?sw=2000&sh=2000&sm=fit&sfrm=tif&q=80"
+    }
+  ],
+  "name": "Coupe White Porcelain Dinnerware Collection",
+  "preDiscountPrice": null,
+  "price": 4.99,
+  "productId": "SET1305",
+  "reviews": [
+    {
+      "author": "LoriK",
+      "content": "Daily use at our home and I absolutely love how simple, yet elegant these plates look. Easy to clean.",
+      "date": "2024-11-25T20:36:06.206Z",
+      "rating": 5,
+      "title": "Love these plates!!"
+    },
+    {
+      "author": "Sweetpea",
+      "content": "Chic plates, great value for money",
+      "date": "2024-11-10T21:30:29.880Z",
+      "rating": 5,
+      "title": "Love it"
+    }
+  ],
+  "seller": {
+    "name": "World Market",
+    "rating": null,
+    "url": "https://www.worldmarket.com"
+  },
+  "serialNumbers": [
+    {
+      "type": "SKU",
+      "value": "SET1305"
+    }
+  ],
+  "specifications": [],
+  "url": "https://www.worldmarket.com/p/coupe-white-porcelain-dinnerware-collection-SET1305.html",
+  "videos": []
+}

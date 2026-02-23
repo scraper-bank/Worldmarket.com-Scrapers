@@ -1,0 +1,62 @@
+{
+  "aggregateRating": {
+    "bestRating": 5,
+    "ratingValue": 4.63,
+    "reviewCount": 48,
+    "worstRating": 1
+  },
+  "availability": "out_of_stock",
+  "brand": "World Market",
+  "category": "Dinnerware Collections",
+  "currency": "USD",
+  "description": "The classic style, bright white glossy finish and elegant simplicity of our Coupe dinnerware from Thailand makes it a go-to for everyday meals and entertaining. Paired with colorful patterns or solid neutrals, these new dining essentials set an inviting table.",
+  "features": [
+    "For more information on available delivery options please see Shipping Methods & Costs and Shipping Rules & Restrictions.",
+    "Returns are eligible within 60 days from the date of purchase. Please see our Return Policy for more information.",
+    "Gift Cards and Alcohol excluded from returns; see full Return Policy for details."
+  ],
+  "images": [
+    {
+      "alt_text": "Coupe White Porcelain Dinnerware Collection",
+      "url": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwb0cf0350/images/large/SET1305_XXX_v1.jpg?sw=768&sh=768&sm=fit&sfrm=jpg&q=80"
+    }
+  ],
+  "name": "Coupe White Porcelain Dinnerware Collection",
+  "preDiscountPrice": null,
+  "price": 4.99,
+  "productId": "SET1305",
+  "reviews": [
+    {
+      "author": "By LoriK",
+      "content": "Daily use at our home and I absolutely love how simple, yet elegant these plates look. Easy to clean.",
+      "date": "2024-11-25T20:36:06.206Z",
+      "rating": 555,
+      "title": "Love these plates!!"
+    },
+    {
+      "author": "By Sweetpea",
+      "content": "Chic plates, great value for money",
+      "date": "2024-11-10T21:30:29.880Z",
+      "rating": 555,
+      "title": "Love it"
+    }
+  ],
+  "seller": {
+    "name": "World Market",
+    "rating": null,
+    "url": "https://www.worldmarket.com/"
+  },
+  "serialNumbers": [
+    {
+      "type": "SKU",
+      "value": "SET1305"
+    },
+    {
+      "type": "Other",
+      "value": "SET1305"
+    }
+  ],
+  "specifications": [],
+  "url": "https://www.worldmarket.com/p/coupe-white-porcelain-dinnerware-collection-SET1305.html",
+  "videos": []
+}

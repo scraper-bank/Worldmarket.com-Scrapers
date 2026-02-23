@@ -1,0 +1,194 @@
+{
+  "appliedFilters": [
+    {
+      "filterName": "Category",
+      "filterValue": "Outdoor Furniture Collections"
+    }
+  ],
+  "bannerImage": null,
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.worldmarket.com/"
+    },
+    {
+      "name": "Outdoor",
+      "url": "https://www.worldmarket.com/c/outdoor/"
+    },
+    {
+      "name": "Outdoor Furniture Collections",
+      "url": "https://www.worldmarket.com/c/outdoor/outdoor-furniture-collections-1/"
+    }
+  ],
+  "categoryId": "116817",
+  "categoryName": "Outdoor Furniture Collections & Sets",
+  "categoryUrl": "https://www.worldmarket.com/c/outdoor/outdoor-furniture-collections-1/",
+  "description": "Discover stylish outdoor furniture collections at World Market! Shop online for home delivery or pick up in-store. Elevate your outdoor space today!",
+  "pagination": {
+    "currentPage": 1,
+    "nextPageUrl": null,
+    "prevPageUrl": null,
+    "resultsPerPage": 60,
+    "totalPages": 1,
+    "totalResults": 9
+  },
+  "products": [
+    {
+      "availability": "in_stock",
+      "brand": null,
+      "currency": "USD",
+      "image": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwd888ff32/images/large/127362_XXX_v1.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Brussels Brown Eucalyptus Wood 4 Piece Outdoor Furniture Set",
+      "preDiscountPrice": null,
+      "price": 2499.99,
+      "productId": "57011027",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.worldmarket.com/p/brussels-brown-eucalyptus-wood-4-piece-outdoor-furniture-set-57011027.html"
+    },
+    {
+      "availability": "in_stock",
+      "brand": null,
+      "currency": "USD",
+      "image": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw326abf0f/images/large/SET39408_XXX_v1.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Pinamar All Weather Wicker Outdoor Furniture Collection",
+      "preDiscountPrice": null,
+      "price": 179.99,
+      "productId": "10008223",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.worldmarket.com/p/pinamar-all-weather-wicker-outdoor-furniture-collection-SET39408.html"
+    },
+    {
+      "availability": "in_stock",
+      "brand": null,
+      "currency": "USD",
+      "image": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw3fab62ae/images/large/SET52959_XXX_v1.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Danner Eucalyptus Wood Folding Outdoor Dining Collection",
+      "preDiscountPrice": null,
+      "price": 379.99,
+      "productId": "10012808",
+      "rating": 4.3,
+      "reviewCount": 4,
+      "url": "https://www.worldmarket.com/p/danner-eucalyptus-wood-folding-outdoor-dining-collection-SET52959.html"
+    },
+    {
+      "availability": "in_stock",
+      "brand": null,
+      "currency": "USD",
+      "image": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw7ec7a19b/images/large/129398_XXX_v1.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Kiva Teak Wood and All Weather Wicker 3 Piece Outdoor Dining Set",
+      "preDiscountPrice": null,
+      "price": 2299.99,
+      "productId": "57011220",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.worldmarket.com/p/kiva-teak-wood-and-all-weather-wicker-3-piece-outdoor-dining-set-57011220.html"
+    },
+    {
+      "availability": "out_of_stock",
+      "brand": null,
+      "currency": "USD",
+      "image": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwf651142f/images/large/SET118239_XXX_v1.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Kiev Slatted Wood and Metal Outdoor Dining Collection",
+      "preDiscountPrice": null,
+      "price": null,
+      "productId": "57008903",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.worldmarket.com/p/kiev-slatted-wood-and-metal-outdoor-dining-collection-SET118239.html"
+    },
+    {
+      "availability": "in_stock",
+      "brand": null,
+      "currency": "USD",
+      "image": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw03a42301/images/large/SET52970_XXX_v1.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Oreton Square Wood Outdoor Pub Dining Collection",
+      "preDiscountPrice": null,
+      "price": 399.99,
+      "productId": "10012818",
+      "rating": 5,
+      "reviewCount": 1,
+      "url": "https://www.worldmarket.com/p/oreton-square-wood-outdoor-pub-dining-collection-SET52970.html"
+    },
+    {
+      "availability": "in_stock",
+      "brand": null,
+      "currency": "USD",
+      "image": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw4e26cf9a/images/large/SET100775_XXX_v1.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Kimo Counter Height Outdoor Dining Collection",
+      "preDiscountPrice": null,
+      "price": 799.99,
+      "productId": "57005237",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.worldmarket.com/p/kimo-counter-height-outdoor-dining-collection-SET100775.html"
+    },
+    {
+      "availability": "in_stock",
+      "brand": null,
+      "currency": "USD",
+      "image": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwb541594b/images/large/SET94934_XXX_v1.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Napa Metal and Acacia Outdoor Pub Dining Collection",
+      "preDiscountPrice": null,
+      "price": 299.99,
+      "productId": "57003693",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.worldmarket.com/p/napa-metal-and-acacia-outdoor-pub-dining-collection-SET94934.html"
+    },
+    {
+      "availability": "in_stock",
+      "brand": null,
+      "currency": "USD",
+      "image": "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dwf321aa44/images/large/SET85477_XXX_v1.jpg?sw=385&sh=385&sm=fit&sfrm=jpg&q=80",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Aria Wood And Stone Counter Height Outdoor Dining Collection",
+      "preDiscountPrice": null,
+      "price": 399.99,
+      "productId": "57002202",
+      "rating": 5,
+      "reviewCount": 1,
+      "url": "https://www.worldmarket.com/p/aria-wood-and-stone-counter-height-outdoor-dining-collection-SET85477.html"
+    }
+  ],
+  "subcategories": [
+    {
+      "name": "Outdoor Lounge Sets",
+      "productCount": null,
+      "url": "https://www.worldmarket.com/c/outdoor/outdoor-lounge-furniture/outdoor-lounge-sets/"
+    },
+    {
+      "name": "Outdoor Dining Sets",
+      "productCount": null,
+      "url": "https://www.worldmarket.com/c/outdoor/outdoor-dining-furniture/outdoor-dining-sets/"
+    },
+    {
+      "name": "Outdoor Lounge Collections",
+      "productCount": null,
+      "url": "https://www.worldmarket.com/c/outdoor/outdoor-furniture-collections/outdoor-lounge-collections/"
+    },
+    {
+      "name": "Outdoor Dining Collections",
+      "productCount": null,
+      "url": "https://www.worldmarket.com/c/outdoor/outdoor-furniture-collections/outdoor-dining-collections/"
+    }
+  ]
+}
